@@ -1,0 +1,1689 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scuola dell'Infanzia Bilingue Filosofia | Palo del Colle</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            pink: '#FFE5EC',
+                            mint: '#D8F3DC',
+                            yellow: '#FEF9C3',
+                            blue: '#E0F2FE',
+                            purple: '#F3E8FF',
+                            orange: '#FFEDD5',
+                            teal: '#0D9488',
+                            amber: '#D97706',
+                            rose: '#E11D48'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Fredoka', 'sans-serif'],
+                        body: ['Quicksand', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            color: #2D3748;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Fredoka', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-amber-50/30 text-gray-700 antialiased selection:bg-teal-200 selection:text-teal-800">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3 cursor-pointer" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-teal-400 via-amber-300 to-rose-400 flex items-center justify-center shadow-md transform hover:rotate-6 transition-transform">
+                        <i data-lucide="sparkles" class="w-7 h-7 text-white"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-bold font-heading bg-gradient-to-r from-teal-700 via-amber-600 to-rose-500 bg-clip-text text-transparent">Filosofia</span>
+                        <span class="block text-[11px] font-bold text-teal-600 uppercase tracking-widest">Scuola Bilingue • Palo del Colle</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-6 font-medium text-sm">
+                    <a href="#filosofia" class="hover:text-teal-600 transition-colors py-1 border-b-2 border-transparent hover:border-teal-500" data-i18n="nav-philosophy">Filosofia</a>
+                    <a href="#bilinguismo" class="hover:text-rose-500 transition-colors py-1 border-b-2 border-transparent hover:border-rose-400" data-i18n="nav-bilingual">Bilinguismo</a>
+                    <a href="#maestre" class="hover:text-purple-600 transition-colors py-1 border-b-2 border-transparent hover:border-purple-400" data-i18n="nav-team">Maestre</a>
+                    <a href="#menu" class="hover:text-amber-600 transition-colors py-1 border-b-2 border-transparent hover:border-amber-400" data-i18n="nav-menu">Mensa & Celiachia</a>
+                    <a href="#tariffe" class="hover:text-teal-600 transition-colors py-1 border-b-2 border-transparent hover:border-teal-400" data-i18n="nav-pricing">Rette & INPS</a>
+                    <a href="#giornata" class="hover:text-sky-600 transition-colors py-1 border-b-2 border-transparent hover:border-sky-400" data-i18n="nav-schedule">Giornata Tipo</a>
+                    <a href="#stagioni" class="hover:text-orange-500 transition-colors py-1 border-b-2 border-transparent hover:border-orange-400" data-i18n="nav-seasons">Stagioni</a>
+                    <a href="#foto" class="hover:text-amber-600 transition-colors py-1 border-b-2 border-transparent hover:border-amber-400 flex items-center space-x-1" data-i18n="nav-photos">
+                        <i data-lucide="lock" class="w-3.5 h-3.5 text-amber-500"></i>
+                        <span>Area Foto</span>
+                    </a>
+                    <a href="#iscrizioni" class="hover:text-teal-600 transition-colors py-1 border-b-2 border-transparent hover:border-teal-400 font-bold" data-i18n="nav-enroll">Iscrizioni</a>
+                </div>
+
+                <!-- Right Action & Language Switcher -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <!-- Language Selector -->
+                    <div class="flex items-center bg-gray-100 p-1 rounded-full text-xs font-semibold">
+                        <button onclick="setLanguage('it')" id="lang-it" class="px-3 py-1.5 rounded-full bg-white text-teal-800 shadow-sm transition-all">IT</button>
+                        <button onclick="setLanguage('en')" id="lang-en" class="px-3 py-1.5 rounded-full text-gray-500 hover:text-gray-800 transition-all">EN</button>
+                        <button onclick="setLanguage('es')" id="lang-es" class="px-3 py-1.5 rounded-full text-gray-500 hover:text-gray-800 transition-all">ES</button>
+                    </div>
+
+                    <a href="#iscrizioni" class="bg-teal-600 hover:bg-teal-700 text-white px-5 py-2.5 rounded-full font-semibold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 text-xs uppercase tracking-wider" data-i18n="nav-cta">
+                        Iscrizioni 2026/27
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="lg:hidden flex items-center space-x-2">
+                    <button id="mobile-menu-btn" class="p-2 rounded-xl text-gray-600 hover:bg-gray-100" aria-label="Menu">
+                        <i data-lucide="menu" class="w-7 h-7"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-gray-100 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#filosofia" class="block py-2 text-gray-700 font-medium" data-i18n="nav-philosophy" onclick="toggleMobileMenu()">Filosofia</a>
+            <a href="#bilinguismo" class="block py-2 text-gray-700 font-medium" data-i18n="nav-bilingual" onclick="toggleMobileMenu()">Bilinguismo</a>
+            <a href="#maestre" class="block py-2 text-gray-700 font-medium" data-i18n="nav-team" onclick="toggleMobileMenu()">Maestre</a>
+            <a href="#menu" class="block py-2 text-gray-700 font-medium" data-i18n="nav-menu" onclick="toggleMobileMenu()">Mensa & Celiachia</a>
+            <a href="#tariffe" class="block py-2 text-gray-700 font-medium" data-i18n="nav-pricing" onclick="toggleMobileMenu()">Rette & INPS</a>
+            <a href="#giornata" class="block py-2 text-gray-700 font-medium" data-i18n="nav-schedule" onclick="toggleMobileMenu()">Giornata Tipo</a>
+            <a href="#stagioni" class="block py-2 text-gray-700 font-medium" data-i18n="nav-seasons" onclick="toggleMobileMenu()">Stagioni</a>
+            <a href="#foto" class="block py-2 text-amber-700 font-semibold" data-i18n="nav-photos" onclick="toggleMobileMenu()">Area Foto Privata</a>
+            <a href="#iscrizioni" class="block py-2 text-teal-700 font-bold" data-i18n="nav-enroll" onclick="toggleMobileMenu()">Iscrizioni Online</a>
+            <a href="#contatti" class="block py-2 text-teal-700 font-bold" data-i18n="nav-contact" onclick="toggleMobileMenu()">Contatti</a>
+            <div class="flex items-center space-x-3 pt-3 border-t border-gray-100">
+                <span class="text-xs font-semibold text-gray-400">Lingua:</span>
+                <button onclick="setLanguage('it')" class="px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold">IT</button>
+                <button onclick="setLanguage('en')" class="px-3 py-1 rounded-full bg-gray-100 text-gray-700 text-xs font-bold">EN</button>
+                <button onclick="setLanguage('es')" class="px-3 py-1 rounded-full bg-gray-100 text-gray-700 text-xs font-bold">ES</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative overflow-hidden py-12 md:py-20 bg-gradient-to-b from-teal-50/60 via-amber-50/40 to-rose-50/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Left Text -->
+                <div class="space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-teal-100 text-teal-800 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-teal-600"></i>
+                        <span>Palo del Colle (Bari) • Fascia 3–6 Anni</span>
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-gray-800 leading-tight">
+                        <span data-i18n="hero-title-1">Scuola dell'Infanzia Bilingue</span> 
+                        <span class="block bg-gradient-to-r from-teal-600 via-amber-500 to-rose-500 bg-clip-text text-transparent font-heading mt-2">Filosofia</span>
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-gray-600 leading-relaxed" data-i18n="hero-subtitle">
+                        Benvenuti a <strong>Filosofia</strong>, la scuola dell'infanzia privata a Palo del Colle dove la crescita dei bambini avviene in un ambiente <strong>No-Screen (senza schermi)</strong>, stimolante, sensoriale e naturalmente multilingue in <strong>Italiano, Inglese e Spagnolo</strong>.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-3 sm:space-y-0 sm:space-x-4 pt-2">
+                        <a href="#iscrizioni" class="w-full sm:w-auto bg-teal-600 hover:bg-teal-700 text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition-all text-center text-sm" data-i18n="hero-btn-primary">
+                            Iscrizioni Online
+                        </a>
+                        <a href="#filosofia" class="w-full sm:w-auto bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 font-bold px-8 py-4 rounded-2xl shadow-sm transition-all text-center text-sm flex items-center justify-center space-x-2" data-i18n="hero-btn-secondary">
+                            <span>La Nostra Filosofia</span>
+                            <i data-lucide="arrow-down-right" class="w-4 h-4 text-teal-600"></i>
+                        </a>
+                    </div>
+
+                    <!-- Key highlights badges -->
+                    <div class="pt-6 grid grid-cols-3 gap-3 text-center border-t border-amber-200/60">
+                        <div class="p-3 bg-white/80 backdrop-blur rounded-2xl border border-white shadow-sm">
+                            <span class="block text-xl font-bold text-rose-500 font-heading">No-Screen</span>
+                            <span class="text-xs text-gray-600 font-medium" data-i18n="badge-screenfree">Senza Schermi</span>
+                        </div>
+                        <div class="p-3 bg-white/80 backdrop-blur rounded-2xl border border-white shadow-sm">
+                            <span class="block text-xl font-bold text-amber-500 font-heading">3 Lingue</span>
+                            <span class="text-xs text-gray-600 font-medium" data-i18n="badge-languages">IT • EN • ES</span>
+                        </div>
+                        <div class="p-3 bg-white/80 backdrop-blur rounded-2xl border border-white shadow-sm">
+                            <span class="block text-xl font-bold text-teal-600 font-heading">Celiachia</span>
+                            <span class="text-xs text-gray-600 font-medium" data-i18n="badge-celiac">Mensa Gluten-Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Image -->
+                <div class="relative flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <div class="relative bg-white p-4 rounded-3xl shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500 border-4 border-amber-100">
+                            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=80" alt="Bambini a scuola Filosofia" class="rounded-2xl object-cover h-80 w-full" onerror="this.src='https://placehold.co/600x400/D8F3DC/059669?text=Scuola+Filosofia+Palo+del+Colle'">
+                            <div class="mt-4 flex items-center justify-between px-2">
+                                <div>
+                                    <h4 class="font-bold text-gray-800 font-heading text-base">Attività Sensoriali all'Aperto</h4>
+                                    <p class="text-xs text-gray-500">Giardino didattico di Filosofia</p>
+                                </div>
+                                <span class="bg-rose-100 text-rose-600 p-2 rounded-full">
+                                    <i data-lucide="heart" class="w-5 h-5 fill-rose-500"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="absolute -bottom-6 -left-6 bg-white p-3 rounded-2xl shadow-xl border border-teal-100 flex items-center space-x-3 w-60 transform -rotate-2">
+                            <div class="p-3 bg-teal-100 rounded-xl text-teal-700">
+                                <i data-lucide="globe-2" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-gray-800">Immersione Trilingue</p>
+                                <p class="text-[11px] text-teal-600 font-semibold">Italiano • English • Español</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 1: LA NOSTRA FILOSOFIA (SCREEN-FREE & PEDAGOGY) -->
+    <section id="filosofia" class="py-16 bg-white border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-amber-50/60 to-teal-50/40 rounded-3xl p-8 md:p-12 shadow-sm border border-amber-100">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <span class="inline-flex items-center space-x-2 bg-rose-100 text-rose-700 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
+                            <i data-lucide="shield-off" class="w-4 h-4"></i>
+                            <span data-i18n="policy-tag">La Filosofia Educativa</span>
+                        </span>
+                        <h2 class="text-3xl sm:text-4xl font-bold font-heading text-gray-800 mb-6 leading-snug" data-i18n="policy-title">
+                            Scuola dell'Infanzia "Filosofia": Scelta Screen-Free
+                        </h2>
+                        
+                        <div class="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed">
+                            <p data-i18n="policy-p1">
+                                Presso la scuola dell'infanzia <strong>Filosofia</strong> a Palo del Colle, la nostra priorità pedagogica è garantire una crescita sana al riparo da iper-stimolazioni digitali. Crediamo fermamente nel valore del contatto con i materiali reali, della natura e della relazione interpersonale.
+                            </p>
+                            
+                            <!-- Highlight Box -->
+                            <div class="bg-rose-50/80 border-l-4 border-rose-400 p-4 rounded-r-2xl">
+                                <h4 class="font-bold text-rose-800 font-heading text-sm flex items-center space-x-2">
+                                    <i data-lucide="tv" class="w-4 h-4 text-rose-500"></i>
+                                    <span data-i18n="policy-box-title">Uso Eccezionale degli Schermi</span>
+                                </h4>
+                                <p class="text-xs text-rose-900 mt-1 leading-normal" data-i18n="policy-box-desc">
+                                    I dispositivi digitali <strong>NON fanno parte della routine quotidiana</strong>. In casi del tutto eccezionali o durante eventi speciali festivi, proponiamo la visione guidata di cortometraggi d'autore o film d'animazione educativi <strong>esclusivamente in lingua originale (Inglese o Spagnolo)</strong> per favorire la comprensione uditiva.
+                                </p>
+                            </div>
+
+                            <ul class="space-y-3 pt-2">
+                                <li class="flex items-start space-x-3 text-xs sm:text-sm">
+                                    <div class="p-1 bg-teal-100 text-teal-700 rounded-full mt-0.5">
+                                        <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                                    </div>
+                                    <span class="text-gray-700 font-medium" data-i18n="policy-li-1">Laboratori outdoor nel giardino recintato e orto biologico.</span>
+                                </li>
+                                <li class="flex items-start space-x-3 text-xs sm:text-sm">
+                                    <div class="p-1 bg-teal-100 text-teal-700 rounded-full mt-0.5">
+                                        <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                                    </div>
+                                    <span class="text-gray-700 font-medium" data-i18n="policy-li-2">Manipolazione diretta di argilla, legno, colori ad acqua e farina.</span>
+                                </li>
+                                <li class="flex items-start space-x-3 text-xs sm:text-sm">
+                                    <div class="p-1 bg-teal-100 text-teal-700 rounded-full mt-0.5">
+                                        <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                                    </div>
+                                    <span class="text-gray-700 font-medium" data-i18n="policy-li-3">Relazioni di gruppo autentiche, ascolto empatico e comunicazione attiva.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Side Features Grid -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white p-6 rounded-2xl border border-amber-200/70 text-center shadow-sm">
+                            <div class="w-12 h-12 bg-amber-400 text-amber-950 rounded-2xl mx-auto flex items-center justify-center mb-3 shadow-sm">
+                                <i data-lucide="palette" class="w-6 h-6"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-800 font-heading text-base" data-i18n="feat-art-title">Arte & Manualità</h4>
+                            <p class="text-xs text-gray-500 mt-1" data-i18n="feat-art-desc">Materiali di riciclo e colori ad acqua edibili</p>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-2xl border border-teal-200/70 text-center shadow-sm">
+                            <div class="w-12 h-12 bg-teal-500 text-white rounded-2xl mx-auto flex items-center justify-center mb-3 shadow-sm">
+                                <i data-lucide="trees" class="w-6 h-6"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-800 font-heading text-base" data-i18n="feat-nature-title">Orto Didattico</h4>
+                            <p class="text-xs text-gray-500 mt-1" data-i18n="feat-nature-desc">Esperienza viva della terra a Palo del Colle</p>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-2xl border border-purple-200/70 text-center shadow-sm">
+                            <div class="w-12 h-12 bg-purple-500 text-white rounded-2xl mx-auto flex items-center justify-center mb-3 shadow-sm">
+                                <i data-lucide="music" class="w-6 h-6"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-800 font-heading text-base" data-i18n="feat-music-title">Musica & Ritmo</h4>
+                            <p class="text-xs text-gray-500 mt-1" data-i18n="feat-music-desc">Educazione al suono e movimento corporeo</p>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-2xl border border-rose-200/70 text-center shadow-sm">
+                            <div class="w-12 h-12 bg-rose-500 text-white rounded-2xl mx-auto flex items-center justify-center mb-3 shadow-sm">
+                                <i data-lucide="book-open" class="w-6 h-6"></i>
+                            </div>
+                            <h4 class="font-bold text-gray-800 font-heading text-base" data-i18n="feat-book-title">Letture Animate</h4>
+                            <p class="text-xs text-gray-500 mt-1" data-i18n="feat-book-desc">Fiabe classiche in lingua originale</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: BILINGUISM (IT / EN / ES) -->
+    <section id="bilinguismo" class="py-16 bg-white border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-rose-500 font-bold tracking-wider uppercase text-xs" data-i18n="sec-lang-tag">Apprendimento Naturale</span>
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading text-gray-800 mt-2" data-i18n="sec-lang-title">Apprendimento Trilingue: IT, EN & ES</h2>
+                <p class="text-gray-600 mt-3 text-sm sm:text-base" data-i18n="sec-lang-desc">Alla scuola dell'infanzia <strong>Filosofia</strong> l'acquisizione delle lingue avviene spontaneamente durante il gioco, i canti e le routine di ogni giorno con maestre esperte e madrelingua.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Italian -->
+                <div class="bg-emerald-50/60 p-8 rounded-3xl border border-emerald-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-emerald-500 text-white rounded-2xl flex items-center justify-center mb-6 shadow-md text-2xl font-bold font-heading">
+                        IT
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 font-heading mb-3" data-i18n="lang-it-title">Italiano: Le Radici</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed" data-i18n="lang-it-desc">
+                        Sviluppo armonioso della lingua madre, narrazione di fiabe, teatro dei burattini e arricchimento del vocabolario affettivo.
+                    </p>
+                </div>
+
+                <!-- English -->
+                <div class="bg-sky-50/60 p-8 rounded-3xl border border-sky-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-sky-500 text-white rounded-2xl flex items-center justify-center mb-6 shadow-md text-2xl font-bold font-heading">
+                        EN
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 font-heading mb-3" data-i18n="lang-en-title">English: Daily Fun</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed" data-i18n="lang-en-desc">
+                        Nursery rhymes, storytelling and active games in English. Children absorb sounds, rhythm, and vocabulary effortlessly during routines.
+                    </p>
+                </div>
+
+                <!-- Spanish -->
+                <div class="bg-amber-50/60 p-8 rounded-3xl border border-amber-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-amber-500 text-white rounded-2xl flex items-center justify-center mb-6 shadow-md text-2xl font-bold font-heading">
+                        ES
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 font-heading mb-3" data-i18n="lang-es-title">Español: Alegría y Ritmo</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed" data-i18n="lang-es-desc">
+                        Canciones, juegos de grupo y talleres sensoriales en español para una espontaneidad expresiva natural.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: TEAM & EDUCATORS -->
+    <section id="maestre" class="py-16 bg-gradient-to-b from-white to-purple-50/30 border-b border-purple-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-purple-600 font-bold tracking-wider uppercase text-xs" data-i18n="team-tag">Educatrici di Filosofia</span>
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading text-gray-800 mt-2" data-i18n="team-title">Le Nostre Maestre Madrelingua</h2>
+                <p class="text-gray-600 mt-3 text-sm sm:text-base" data-i18n="team-desc">Un team qualificato ed empatico che accompagna ogni bambino nel rispetto dei suoi tempi emotivi e di apprendimento.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Teacher 1: Italian -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-purple-100 flex flex-col justify-between hover:shadow-xl transition-all group">
+                    <div>
+                        <div class="relative mb-6">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80" alt="Maestra Lucia" class="w-28 h-28 mx-auto rounded-full object-cover border-4 border-rose-200 group-hover:scale-105 transition-transform" onerror="this.src='https://placehold.co/200x200/FFE5EC/E11D48?text=Lucia'">
+                            <span class="absolute bottom-0 right-1/2 translate-x-10 bg-emerald-500 text-white text-[10px] font-bold px-3 py-1 rounded-full shadow">Docente IT</span>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-xl font-bold font-heading text-gray-800">Maestra Lucia</h3>
+                            <p class="text-xs text-rose-500 font-semibold" data-i18n="teacher1-role">Coordinatrice Pedagogica & Docente IT</p>
+                            <p class="text-xs text-gray-400 mt-1">Laurea in Scienze della Formazione Primaria</p>
+                        </div>
+                        <p class="text-gray-600 text-xs mt-4 leading-relaxed text-center" data-i18n="teacher1-bio">
+                            "A 'Filosofia' accogliamo ogni bambino come un individuo unico. Con fiabe e laboratori sensoriali sviluppiamo creatività e autonomia."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-center space-x-2 text-xs text-gray-500">
+                        <i data-lucide="heart" class="w-4 h-4 text-rose-400"></i>
+                        <span>Specialista Outdoor Education</span>
+                    </div>
+                </div>
+
+                <!-- Teacher 2: English -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-purple-100 flex flex-col justify-between hover:shadow-xl transition-all group">
+                    <div>
+                        <div class="relative mb-6">
+                            <img src="https://images.unsplash.com/photo-1580894732413-b7ce296a40a5?auto=format&fit=crop&w=500&q=80" alt="Teacher Sarah" class="w-28 h-28 mx-auto rounded-full object-cover border-4 border-sky-200 group-hover:scale-105 transition-transform" onerror="this.src='https://placehold.co/200x200/E0F2FE/0284C7?text=Sarah'">
+                            <span class="absolute bottom-0 right-1/2 translate-x-10 bg-sky-500 text-white text-[10px] font-bold px-3 py-1 rounded-full shadow">Native EN</span>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-xl font-bold font-heading text-gray-800">Teacher Sarah</h3>
+                            <p class="text-xs text-sky-600 font-semibold" data-i18n="teacher2-role">Native English Educator</p>
+                            <p class="text-xs text-gray-400 mt-1">Certificata CELTA & Early Years</p>
+                        </div>
+                        <p class="text-gray-600 text-xs mt-4 leading-relaxed text-center" data-i18n="teacher2-bio">
+                            "Learning English is a natural adventure! We sing, explore nature, and interact in English every single day."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-center space-x-2 text-xs text-gray-500">
+                        <i data-lucide="music" class="w-4 h-4 text-sky-400"></i>
+                        <span>Storytelling & Music Lab</span>
+                    </div>
+                </div>
+
+                <!-- Teacher 3: Spanish -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-purple-100 flex flex-col justify-between hover:shadow-xl transition-all group">
+                    <div>
+                        <div class="relative mb-6">
+                            <img src="https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=500&q=80" alt="Profe Elena" class="w-28 h-28 mx-auto rounded-full object-cover border-4 border-amber-200 group-hover:scale-105 transition-transform" onerror="this.src='https://placehold.co/200x200/FEF9C3/D97706?text=Elena'">
+                            <span class="absolute bottom-0 right-1/2 translate-x-10 bg-amber-500 text-white text-[10px] font-bold px-3 py-1 rounded-full shadow">Madrelingua ES</span>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-xl font-bold font-heading text-gray-800">Profe Elena</h3>
+                            <p class="text-xs text-amber-600 font-semibold" data-i18n="teacher3-role">Educadora de Español</p>
+                            <p class="text-xs text-gray-400 mt-1">Maestría en Educación Infantil Intercultural</p>
+                        </div>
+                        <p class="text-gray-600 text-xs mt-4 leading-relaxed text-center" data-i18n="teacher3-bio">
+                            "¡Con canciones rítmicas y juegos artísticos aprendemos español jugando y disfrutando cada momento!"
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-center space-x-2 text-xs text-gray-500">
+                        <i data-lucide="palette" class="w-4 h-4 text-amber-500"></i>
+                        <span>Arte & Espressione Corporale</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: NUTRITION & CELIAC/ALLERGY SPECIAL CARE -->
+    <section id="menu" class="py-16 bg-white border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-amber-600 font-bold tracking-wider uppercase text-xs" data-i18n="menu-tag">Cucina Interna Biologica</span>
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading text-gray-800 mt-2" data-i18n="menu-title">Alimentazione Sana & Menù Celiaci</h2>
+                <p class="text-gray-600 mt-3 text-sm sm:text-base" data-i18n="menu-desc">La mensa interna di <strong>Filosofia</strong> prepara pasti freschi biologici a filiera corta a Palo del Colle con massima attenzione per allergie e intolleranze.</p>
+            </div>
+
+            <!-- Celiac Highlight Card -->
+            <div class="mb-10 bg-gradient-to-r from-teal-600 to-amber-600 text-white rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-hidden">
+                <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="p-3.5 bg-white/20 backdrop-blur rounded-2xl text-white flex-shrink-0">
+                            <i data-lucide="shield-check" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <span class="bg-white/20 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider" data-i18n="celiac-badge">100% Sicuro & Certificato</span>
+                            <h3 class="text-xl sm:text-2xl font-bold font-heading mt-2" data-i18n="celiac-title">Menù Dedicato per Celiaci e Intolleranze Alimentari</h3>
+                            <p class="text-xs sm:text-sm text-amber-50 mt-1 leading-relaxed" data-i18n="celiac-desc">
+                                La scuola dispone di una cucina attrezzata con area separata esente da contaminazioni incrociate. Serviamo menù personalizzati per celiachia (Gluten-Free), intolleranza al lattosio, allergie alle uova e diete etiche, approvati da nutrizionista pediatrico.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-full md:w-auto text-center">
+                        <a href="#contatti" class="inline-block w-full md:w-auto bg-white hover:bg-amber-50 text-teal-900 font-bold px-6 py-3 rounded-2xl shadow-md transition-all text-xs uppercase" data-i18n="celiac-btn">
+                            Richiedi Menù Personalizzato
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Day Selector -->
+            <div class="bg-amber-50/40 border border-amber-200 rounded-3xl p-6 md:p-8 shadow-sm">
+                <div class="flex flex-wrap justify-center gap-2 mb-8">
+                    <button onclick="showMenuDay('lunedi')" id="tab-lunedi" class="menu-tab-btn active bg-teal-600 text-white px-5 py-2.5 rounded-full text-xs font-bold shadow transition-all">Lunedì</button>
+                    <button onclick="showMenuDay('martedi')" id="tab-martedi" class="menu-tab-btn bg-white hover:bg-amber-100 text-gray-700 px-5 py-2.5 rounded-full text-xs font-bold transition-all">Martedì</button>
+                    <button onclick="showMenuDay('mercoledi')" id="tab-mercoledi" class="menu-tab-btn bg-white hover:bg-amber-100 text-gray-700 px-5 py-2.5 rounded-full text-xs font-bold transition-all">Mercoledì</button>
+                    <button onclick="showMenuDay('giovedi')" id="tab-giovedi" class="menu-tab-btn bg-white hover:bg-amber-100 text-gray-700 px-5 py-2.5 rounded-full text-xs font-bold transition-all">Giovedì</button>
+                    <button onclick="showMenuDay('venerdi')" id="tab-venerdi" class="menu-tab-btn bg-white hover:bg-amber-100 text-gray-700 px-5 py-2.5 rounded-full text-xs font-bold transition-all">Venerdì</button>
+                </div>
+
+                <div id="menu-day-content" class="grid md:grid-cols-3 gap-6 items-center">
+                    <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm md:col-span-2 space-y-4">
+                        <div class="flex items-center justify-between border-b border-gray-100 pb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-teal-600 flex items-center space-x-1">
+                                <i data-lucide="soup" class="w-4 h-4"></i>
+                                <span id="menu-day-name">Pranzo del Lunedì</span>
+                            </span>
+                            <span class="bg-emerald-100 text-emerald-800 text-[10px] font-bold px-3 py-1 rounded-full">Pranzo 12:00</span>
+                        </div>
+                        
+                        <div class="space-y-3">
+                            <div>
+                                <h5 class="text-xs text-gray-400 uppercase font-bold">Primo Piatto</h5>
+                                <p id="menu-primo" class="text-base font-bold text-gray-800 font-heading">Risottino biologico alle zucchine e caciotta dolce locale</p>
+                            </div>
+                            <div>
+                                <h5 class="text-xs text-gray-400 uppercase font-bold">Secondo & Contorno</h5>
+                                <p id="menu-secondo" class="text-sm font-semibold text-gray-700">Polpettine al vapore con carote baby al forno e olio EVO di Palo</p>
+                            </div>
+                            <div>
+                                <h5 class="text-xs text-gray-400 uppercase font-bold">Frutta Fresca</h5>
+                                <p id="menu-frutta" class="text-xs text-gray-600">Mela biologica a spicchi</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-4 flex flex-col justify-between h-full">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-rose-500 flex items-center space-x-1 mb-2">
+                                <i data-lucide="cookie" class="w-4 h-4"></i>
+                                <span>Merenda Pomeridiana</span>
+                            </span>
+                            <p id="menu-merenda" class="text-sm font-bold text-gray-800 font-heading">Yogurt biologico con banana schiacciata e biscotto di farro</p>
+                        </div>
+
+                        <div class="pt-4 border-t border-gray-100">
+                            <button onclick="downloadMenuPDF()" class="w-full bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold py-2.5 px-4 rounded-xl shadow transition-all flex items-center justify-center space-x-2">
+                                <i data-lucide="download" class="w-4 h-4"></i>
+                                <span data-i18n="menu-download-btn">Scarica Menù Mensile (PDF)</span>
+                            </button>
+                            <p id="pdf-feedback" class="hidden text-[11px] font-bold text-teal-700 text-center mt-2">
+                                <i data-lucide="check" class="w-3 h-3 inline mr-1"></i>Download Menù avviato!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: PRICING & INPS BONUS -->
+    <section id="tariffe" class="py-16 bg-gradient-to-b from-white via-teal-50/20 to-emerald-50/30 border-b border-teal-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-teal-600 font-bold tracking-wider uppercase text-xs" data-i18n="pricing-tag">Rette Trasparenti</span>
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading text-gray-800 mt-2" data-i18n="pricing-title">Rette Mensili & Bonus INPS</h2>
+                <p class="text-gray-600 mt-3 text-sm sm:text-base" data-i18n="pricing-desc">
+                    La scuola <strong>Filosofia</strong> offre tariffe chiare e trasparenti. Tutte le fatture rilasciate sono idonee per ottenere il <strong>Bonus INPS</strong>.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Plan 1 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all border border-gray-200 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-block bg-teal-100 text-teal-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase mb-4" data-i18n="plan1-badge">Tempo Parziale</div>
+                        <h3 class="text-2xl font-bold font-heading text-gray-800" data-i18n="plan1-title">Fascia Mattutina</h3>
+                        <p class="text-xs text-gray-500 mt-1" data-i18n="plan1-hours">Orario: 07:30 - 13:30 (Mensa Inclusa)</p>
+
+                        <div class="my-6">
+                            <span class="text-4xl font-bold font-heading text-teal-600">€ 290</span>
+                            <span class="text-xs text-gray-400 font-medium">/ mese</span>
+                        </div>
+
+                        <ul class="space-y-3 text-xs text-gray-600">
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-teal-500"></i>
+                                <span data-i18n="plan1-f1">Circle time & attività bilingue mattutine</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-teal-500"></i>
+                                <span data-i18n="plan1-f2">Pranzo biologico preparato in sede</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-teal-500"></i>
+                                <span data-i18n="plan1-f3">Accesso alla Galleria Foto Privata</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="#iscrizioni" class="mt-8 block text-center bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 rounded-2xl shadow transition-all text-xs uppercase" data-i18n="plan-btn">
+                        Richiedi Disponibilità
+                    </a>
+                </div>
+
+                <!-- Plan 2 (Highlighted) -->
+                <div class="bg-white rounded-3xl p-8 shadow-md hover:shadow-2xl transition-all border-2 border-teal-500 flex flex-col justify-between relative transform md:-translate-y-2">
+                    <div class="absolute -top-4 right-8 bg-teal-600 text-white text-[10px] font-bold px-4 py-1.5 rounded-full shadow-md uppercase tracking-wider" data-i18n="plan2-pop">Più Richiesto</div>
+                    <div>
+                        <div class="inline-block bg-emerald-100 text-emerald-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase mb-4" data-i18n="plan2-badge">Tempo Pieno</div>
+                        <h3 class="text-2xl font-bold font-heading text-gray-800" data-i18n="plan2-title">Giornata Intera</h3>
+                        <p class="text-xs text-gray-500 mt-1" data-i18n="plan2-hours">Orario: 07:30 - 16:30 (Pasti e Riposo)</p>
+
+                        <div class="my-6">
+                            <span class="text-4xl font-bold font-heading text-teal-600">€ 380</span>
+                            <span class="text-xs text-gray-400 font-medium">/ mese</span>
+                        </div>
+
+                        <ul class="space-y-3 text-xs text-gray-600">
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-teal-500"></i>
+                                <span data-i18n="plan2-f1">Tutte le attività mattutine + pomeridiane</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-teal-500"></i>
+                                <span data-i18n="plan2-f2">Pranzo caldo bio + Merenda</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-teal-500"></i>
+                                <span data-i18n="plan2-f3">Laboratorio di Spagnolo e Musica</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-teal-500"></i>
+                                <span data-i18n="plan2-f4">Riposino guidato in ambiente sanificato</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="#iscrizioni" class="mt-8 block text-center bg-teal-600 hover:bg-teal-700 text-white font-bold py-3.5 rounded-2xl shadow-lg transition-all text-xs uppercase tracking-wider" data-i18n="plan-btn">
+                        Iscrivi Tuo Figlio
+                    </a>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all border border-gray-200 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-block bg-purple-100 text-purple-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase mb-4" data-i18n="plan3-badge">Tempo Prolungato</div>
+                        <h3 class="text-2xl font-bold font-heading text-gray-800" data-i18n="plan3-title">Fascia Estesa</h3>
+                        <p class="text-xs text-gray-500 mt-1" data-i18n="plan3-hours">Orario: 07:30 - 18:00 (Flessibile)</p>
+
+                        <div class="my-6">
+                            <span class="text-4xl font-bold font-heading text-purple-600">€ 440</span>
+                            <span class="text-xs text-gray-400 font-medium">/ mese</span>
+                        </div>
+
+                        <ul class="space-y-3 text-xs text-gray-600">
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-purple-500"></i>
+                                <span data-i18n="plan3-f1">Copertura oraria estesa per genitori lavoratori</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-purple-500"></i>
+                                <span data-i18n="plan3-f2">Tutti i pasti biologici e doppie merende</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="check" class="w-4 h-4 text-purple-500"></i>
+                                <span data-i18n="plan3-f3">Doposcuola ludico in lingua</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="#iscrizioni" class="mt-8 block text-center bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 rounded-2xl shadow transition-all text-xs uppercase" data-i18n="plan-btn">
+                        Richiedi Info
+                    </a>
+                </div>
+            </div>
+
+            <!-- INPS Bonus Banner -->
+            <div class="mt-10 bg-amber-100/70 border border-amber-300 rounded-3xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center space-x-4">
+                    <div class="p-3 bg-amber-400 text-amber-950 rounded-2xl font-heading font-bold text-lg">
+                        INPS
+                    </div>
+                    <div>
+                        <h4 class="font-bold font-heading text-gray-800 text-base" data-i18n="inps-title">Bonus INPS a Palo del Colle</h4>
+                        <p class="text-xs text-gray-600 mt-0.5" data-i18n="inps-desc">Rilasciamo mensilmente le fatture idonee per ottenere il rimborso INPS (fino a 3.000€/anno in base all'ISEE).</p>
+                    </div>
+                </div>
+                <a href="#contatti" class="bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold py-2.5 px-5 rounded-xl whitespace-nowrap shadow transition-all" data-i18n="inps-btn">
+                    Richiedi Supporto Pratiche
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: DAILY ROUTINE -->
+    <section id="giornata" class="py-16 bg-gradient-to-b from-emerald-50/30 to-amber-50/40 border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-sky-600 font-bold tracking-wider uppercase text-xs" data-i18n="sched-tag">Programma Educativo</span>
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading text-gray-800 mt-2" data-i18n="sched-main-title">La Giornata Tipo a "Filosofia"</h2>
+                <p class="text-gray-600 text-sm mt-2" data-i18n="sched-sub">Una routine rassicurante pensata per lo sviluppo sensoriale e relazionale in 3 lingue.</p>
+            </div>
+
+            <div class="space-y-4 max-w-4xl mx-auto">
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-emerald-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-800 flex flex-col items-center justify-center font-heading font-bold text-sm flex-shrink-0">
+                            <span>07:30</span>
+                            <span class="text-[10px] font-normal">09:00</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 font-heading text-base" data-i18n="sched-1-title">Accoglienza & Circle Time Trilingue</h4>
+                            <p class="text-xs text-gray-500 mt-1" data-i18n="sched-1-desc-full">Saluto iniziale in tre lingue (IT/EN/ES), rilevazione delle emozioni e spuntino leggero con frutta bio.</p>
+                        </div>
+                    </div>
+                    <span class="bg-emerald-50 text-emerald-800 text-xs font-semibold px-3 py-1 rounded-full flex-shrink-0">Accoglienza</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-rose-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 rounded-2xl bg-rose-100 text-rose-800 flex flex-col items-center justify-center font-heading font-bold text-sm flex-shrink-0">
+                            <span>09:30</span>
+                            <span class="text-[10px] font-normal">11:30</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 font-heading text-base" data-i18n="sched-2-title">Laboratori Sensoriali & Outdoor Education</h4>
+                            <p class="text-xs text-gray-500 mt-1" data-i18n="sched-2-desc-full">Pittura tattile ad acqua, argilla, cura delle piante nell'orto e giochi in giardino senza schermi.</p>
+                        </div>
+                    </div>
+                    <span class="bg-rose-50 text-rose-800 text-xs font-semibold px-3 py-1 rounded-full flex-shrink-0">Giardino & Arte</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-amber-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 rounded-2xl bg-amber-100 text-amber-800 flex flex-col items-center justify-center font-heading font-bold text-sm flex-shrink-0">
+                            <span>12:00</span>
+                            <span class="text-[10px] font-normal">13:30</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 font-heading text-base" data-i18n="sched-3-title">Pranzo Biologico & Riposo Guidato</h4>
+                            <p class="text-xs text-gray-500 mt-1" data-i18n="sched-3-desc-full">Pasto caldo in mensa biologica con opzioni per celiaci. A seguire, riposino sereno in dormitori climatizzati.</p>
+                        </div>
+                    </div>
+                    <span class="bg-amber-50 text-amber-800 text-xs font-semibold px-3 py-1 rounded-full flex-shrink-0">Mensa & Relax</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-purple-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-16 rounded-2xl bg-purple-100 text-purple-800 flex flex-col items-center justify-center font-heading font-bold text-sm flex-shrink-0">
+                            <span>14:30</span>
+                            <span class="text-[10px] font-normal">16:30</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 font-heading text-base" data-i18n="sched-4-title">Fiabe in Lingua, Musica & Merenda</h4>
+                            <p class="text-xs text-gray-500 mt-1" data-i18n="sched-4-desc-full">Storytelling in Inglese e Spagnolo, percorsi ritmici musicali, merenda bio e prime uscite.</p>
+                        </div>
+                    </div>
+                    <span class="bg-purple-50 text-purple-800 text-xs font-semibold px-3 py-1 rounded-full flex-shrink-0">Musica & Storie</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6.5: SEASONAL ACTIVITIES -->
+    <section id="stagioni" class="py-16 bg-white border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-orange-600 font-bold tracking-wider uppercase text-xs" data-i18n="season-tag">Progetti Annuali</span>
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading text-gray-800 mt-2" data-i18n="season-title">Le Attività nelle 4 Stagioni</h2>
+                <p class="text-gray-600 mt-3 text-sm sm:text-base" data-i18n="season-desc">Il nostro programma segue i ritmi della natura. Ogni stagione offre ai bambini nuove scoperte sensoriali e laboratori tematici bilingue.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Autunno -->
+                <div class="bg-orange-50/50 rounded-3xl p-6 border border-orange-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform">
+                        <i data-lucide="leaf" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 font-heading mb-3" data-i18n="season-aut-t">Autunno</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-orange-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-aut-1">Vendemmia didattica e pigiatura</span></li>
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-orange-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-aut-2">Raccolta delle olive in giardino</span></li>
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-orange-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-aut-3">Laboratori creativi sui colori caldi</span></li>
+                    </ul>
+                </div>
+                <!-- Inverno -->
+                <div class="bg-sky-50/50 rounded-3xl p-6 border border-sky-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-sky-500 text-white rounded-2xl flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform">
+                        <i data-lucide="snowflake" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 font-heading mb-3" data-i18n="season-win-t">Inverno</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-sky-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-win-1">Canti di Natale trilingue</span></li>
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-sky-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-win-2">Letture animate al coperto</span></li>
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-sky-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-win-3">Carnevale delle culture nel mondo</span></li>
+                    </ul>
+                </div>
+                <!-- Primavera -->
+                <div class="bg-emerald-50/50 rounded-3xl p-6 border border-emerald-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-emerald-500 text-white rounded-2xl flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform">
+                        <i data-lucide="flower-2" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 font-heading mb-3" data-i18n="season-spr-t">Primavera</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-spr-1">Semina nell'orto botanico</span></li>
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-spr-2">Caccia alle uova (Easter Hunt)</span></li>
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-spr-3">Laboratori su fiori e insetti</span></li>
+                    </ul>
+                </div>
+                <!-- Estate -->
+                <div class="bg-yellow-50/50 rounded-3xl p-6 border border-yellow-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-amber-400 text-white rounded-2xl flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform">
+                        <i data-lucide="sun" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 font-heading mb-3" data-i18n="season-sum-t">Estate</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-sum-1">Giochi d'acqua all'aperto</span></li>
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-sum-2">Summer camp linguistico</span></li>
+                        <li class="flex items-start space-x-2"><i data-lucide="check" class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0"></i><span data-i18n="season-sum-3">Cerimonia dei diplomi per i grandi</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: PROTECTED PARENT PHOTO GALLERY -->
+    <section id="foto" class="py-16 bg-white border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-teal-600 font-bold tracking-wider uppercase text-xs" data-i18n="gal-tag">Spazio Riservato</span>
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading text-gray-800 mt-2" data-i18n="gal-title">Galleria Foto Bambini</h2>
+                <p class="text-gray-600 mt-2 text-sm sm:text-base" data-i18n="gal-desc">
+                    I genitori iscritti a <strong>Filosofia</strong> possono accedere alla <strong>Galleria Riservata protetta da PIN</strong> per seguire i momenti più belli della giornata.
+                </p>
+            </div>
+
+            <!-- PIN Protected Login Box -->
+            <div class="bg-gradient-to-r from-teal-700 to-emerald-600 text-white rounded-3xl p-6 sm:p-8 shadow-xl mb-10 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center space-x-4">
+                    <div class="p-3 bg-white/20 backdrop-blur rounded-2xl text-white flex-shrink-0">
+                        <i data-lucide="lock" class="w-8 h-8"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold font-heading text-lg" data-i18n="parent-box-title">Area Riservata Genitori (PIN Segreto)</h4>
+                        <p class="text-xs text-teal-100 mt-0.5" data-i18n="parent-box-desc">Inserisci il PIN fornito dalla scuola per accedere alle foto giornaliere. (PIN Demo: <strong>1234</strong>)</p>
+                        <p id="pin-error-msg" class="hidden text-xs font-bold text-amber-300 mt-1">PIN non valido. Inserisci il codice demo 1234.</p>
+                    </div>
+                </div>
+                
+                <div id="parent-login-container" class="w-full md:w-auto flex flex-col sm:flex-row items-center gap-2">
+                    <input type="password" id="parent-pin-input" placeholder="Inserisci PIN (es. 1234)" class="px-4 py-2.5 rounded-xl text-gray-800 text-sm focus:outline-none w-full sm:w-44 text-center font-bold">
+                    <button onclick="verifyParentPin()" class="w-full sm:w-auto bg-amber-400 hover:bg-amber-300 text-gray-900 font-bold px-5 py-2.5 rounded-xl shadow transition-all text-xs uppercase whitespace-nowrap">
+                        Sblocca Foto
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="flex flex-wrap justify-center gap-2 mb-8">
+                <button onclick="filterGallery('all')" class="gal-btn active bg-teal-600 text-white px-4 py-2 rounded-full text-xs font-semibold shadow-sm transition-all" data-filter="all" data-i18n="gal-filter-all">Tutte le Foto</button>
+                <button onclick="filterGallery('attivita')" class="gal-btn bg-gray-100 hover:bg-teal-100 text-gray-700 px-4 py-2 rounded-full text-xs font-semibold transition-all" data-filter="attivita" data-i18n="gal-filter-act">Outdoor</button>
+                <button onclick="filterGallery('laboratori')" class="gal-btn bg-gray-100 hover:bg-teal-100 text-gray-700 px-4 py-2 rounded-full text-xs font-semibold transition-all" data-filter="laboratori" data-i18n="gal-filter-lab">Laboratori</button>
+                <button onclick="filterGallery('lingue')" class="gal-btn bg-gray-100 hover:bg-teal-100 text-gray-700 px-4 py-2 rounded-full text-xs font-semibold transition-all" data-filter="lingue" data-i18n="gal-filter-lang">Bilingue</button>
+                <button onclick="openUploadModal()" class="bg-amber-100 hover:bg-amber-200 text-amber-800 px-4 py-2 rounded-full text-xs font-bold transition-all flex items-center space-x-1">
+                    <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
+                    <span data-i18n="gal-upload-btn-sm">Carica Foto Demo</span>
+                </button>
+            </div>
+
+            <!-- Gallery Grid with Lightbox Triggers -->
+            <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="gal-item attivita bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all group cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=1200&q=80', 'Esplorazione del Giardino')">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=600&q=80" alt="Bambini nel giardino" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/D8F3DC/059669?text=Orto+Didattico'">
+                        <span class="absolute top-3 left-3 bg-white/90 backdrop-blur text-teal-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase">Outdoor</span>
+                        <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                            <i data-lucide="maximize-2" class="w-8 h-8"></i>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold font-heading text-gray-800 text-base" data-i18n="card1-title">Esplorazione del Giardino</h4>
+                        <p class="text-xs text-gray-500 mt-1" data-i18n="card1-desc">I bambini osservano le piantine dell'orto didattico.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="gal-item laboratori bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all group cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=1200&q=80', 'Pittura Libera Senza Schermi')">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=600&q=80" alt="Pittura e manipolazione" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/FFE5EC/E11D48?text=Pittura+con+Mani'">
+                        <span class="absolute top-3 left-3 bg-white/90 backdrop-blur text-rose-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase">Laboratorio</span>
+                        <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                            <i data-lucide="maximize-2" class="w-8 h-8"></i>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold font-heading text-gray-800 text-base" data-i18n="card2-title">Pittura Libera Senza Schermi</h4>
+                        <p class="text-xs text-gray-500 mt-1" data-i18n="card2-desc">Laboratorio tattile con colori ad acqua edibili.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="gal-item lingue bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all group cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1200&q=80', 'Circle Time & Canti Bilingue')">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=80" alt="Storytelling in lingua" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/FEF9C3/D97706?text=Storytelling+EN/ES'">
+                        <span class="absolute top-3 left-3 bg-white/90 backdrop-blur text-amber-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase">Inglese & Español</span>
+                        <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                            <i data-lucide="maximize-2" class="w-8 h-8"></i>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold font-heading text-gray-800 text-base" data-i18n="card3-title">Circle Time & Canti Bilingue</h4>
+                        <p class="text-xs text-gray-500 mt-1" data-i18n="card3-desc">Momento del mattino in lingua con libri pop-up.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: ISCRIZIONI ONLINE -->
+    <section id="iscrizioni" class="py-16 bg-gradient-to-b from-teal-50/60 to-emerald-50/30 border-b border-teal-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-teal-600 font-bold tracking-wider uppercase text-xs" data-i18n="enr-tag">Anno Scolastico 2026/2027</span>
+                <h2 class="text-3xl sm:text-4xl font-bold font-heading text-gray-800 mt-2" data-i18n="enr-title">Iscrizioni Online Scuola dell'Infanzia</h2>
+                <p class="text-gray-600 mt-3 text-sm sm:text-base" data-i18n="enr-sub">Compila il modulo di pre-iscrizione per bambini dai 3 ai 6 anni. La segreteria ti contatterà per confermare il posto e organizzare un colloquio.</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-white p-8 rounded-3xl shadow-lg border border-teal-200">
+                <form id="enrollment-form" onsubmit="handleEnrollmentSubmit(event)" class="space-y-6">
+                    <!-- Dati Bambino -->
+                    <div>
+                        <h3 class="text-lg font-bold text-teal-800 border-b border-gray-100 pb-2 mb-4" data-i18n="enr-sec-child">1. Dati del Bambino/a</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="enr-lbl-cname">Nome e Cognome *</label>
+                                <input type="text" required placeholder="Es. Sofia Bianchi" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-gray-50">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="enr-lbl-age">Fascia d'Età *</label>
+                                <select required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-gray-50">
+                                    <option value="" disabled selected data-i18n="opt-age-sel">Seleziona l'età</option>
+                                    <option data-i18n="opt-age-3">Sezione Piccoli (3 anni)</option>
+                                    <option data-i18n="opt-age-4">Sezione Medi (4 anni)</option>
+                                    <option data-i18n="opt-age-5">Sezione Grandi (5-6 anni)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Piano Orario & Mensa -->
+                    <div>
+                        <h3 class="text-lg font-bold text-teal-800 border-b border-gray-100 pb-2 mb-4" data-i18n="enr-sec-plan">2. Piano Orario & Mensa</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="enr-lbl-plan">Fascia Oraria *</label>
+                                <select required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-gray-50">
+                                    <option data-i18n="opt-plan-1">Tempo Parziale (07:30 - 13:30)</option>
+                                    <option data-i18n="opt-plan-2">Tempo Pieno (07:30 - 16:30)</option>
+                                    <option data-i18n="opt-plan-3">Tempo Prolungato (07:30 - 18:00)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="enr-lbl-diet">Esigenze Mensa *</label>
+                                <select required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-gray-50">
+                                    <option data-i18n="opt-diet-1">Menù Standard</option>
+                                    <option data-i18n="opt-diet-2">Menù Celiaci (Gluten-Free)</option>
+                                    <option data-i18n="opt-diet-3">Menù Intolleranze/Allergie</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dati Genitore -->
+                    <div>
+                        <h3 class="text-lg font-bold text-teal-800 border-b border-gray-100 pb-2 mb-4" data-i18n="enr-sec-parent">3. Dati Genitore</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="enr-lbl-pname">Nome Genitore *</label>
+                                <input type="text" required placeholder="Es. Marco Bianchi" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-gray-50">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="enr-lbl-phone">Telefono *</label>
+                                <input type="tel" required placeholder="+39 340 0000000" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-gray-50">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold py-4 rounded-xl shadow-md transition-all text-sm uppercase tracking-wider flex items-center justify-center space-x-2">
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                        <span data-i18n="enr-submit">Invia Richiesta di Pre-Iscrizione</span>
+                    </button>
+                </form>
+
+                <div id="enrollment-success" class="hidden mt-4 p-6 bg-teal-50 border border-teal-200 text-teal-900 rounded-2xl text-center">
+                    <i data-lucide="check-circle" class="w-12 h-12 mx-auto mb-3 text-teal-600"></i>
+                    <h4 class="font-bold font-heading text-xl mb-1" data-i18n="enr-success-t">Pre-Iscrizione Inviata con Successo!</h4>
+                    <p class="text-sm text-teal-700" data-i18n="enr-success-d">La tua richiesta è stata registrata. Riceverai a breve un'email o una chiamata dalla nostra segreteria per fissare il colloquio conoscitivo. Grazie!</p>
+                    <button onclick="resetEnrollment()" class="mt-4 px-6 py-2 bg-white text-teal-700 border border-teal-200 font-bold rounded-full text-xs shadow-sm hover:bg-teal-100 transition-all" data-i18n="enr-success-btn">Invia un'altra iscrizione</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9: LOCATION & CONTACT FORM -->
+    <section id="contatti" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                
+                <!-- Info Details -->
+                <div class="space-y-6">
+                    <div>
+                        <span class="text-teal-600 font-bold tracking-wider uppercase text-xs" data-i18n="contact-tag">Vieni a Trovarci</span>
+                        <h2 class="text-3xl font-bold font-heading text-gray-800 mt-2" data-i18n="contact-title">Siamo a Palo del Colle</h2>
+                        <p class="text-gray-600 text-sm mt-2" data-i18n="contact-desc">
+                            La scuola <strong>Filosofia</strong> è immersa nel verde con ampi spazi recintati e comodo parcheggio per le famiglie.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-4 p-4 bg-amber-50/60 rounded-2xl border border-amber-100">
+                            <div class="p-3 bg-amber-400 text-amber-950 rounded-xl">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-sm font-heading" data-i18n="contact-addr-title">Indirizzo</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Via della Primavera 12, 70027 Palo del Colle (BA)</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4 p-4 bg-teal-50/60 rounded-2xl border border-teal-100">
+                            <div class="p-3 bg-teal-600 text-white rounded-xl">
+                                <i data-lucide="clock" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-sm font-heading" data-i18n="contact-hours-title">Orari di Apertura</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Dal Lunedì al Venerdì: 07:30 - 18:00</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4 p-4 bg-sky-50/60 rounded-2xl border border-sky-100">
+                            <div class="p-3 bg-sky-500 text-white rounded-xl">
+                                <i data-lucide="phone" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-sm font-heading" data-i18n="contact-phone-title">Telefono & WhatsApp</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">+39 080 991 2345 / +39 340 123 4567</p>
+                                <p class="text-xs text-gray-500">info@scuolafilosofia.it</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Map Embed -->
+                    <div class="relative rounded-3xl overflow-hidden h-48 bg-gray-200 border border-gray-200">
+                        <iframe title="Mappa Palo del Colle" class="w-full h-full border-0" src="https://www.openstreetmap.org/export/embed.html?bbox=16.6850%2C41.0450%2C16.7200%2C41.0680&amp;layer=mapnik&amp;marker=41.0567%2C16.7025" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-amber-50/40 p-8 rounded-3xl border border-amber-200 shadow-lg">
+                    <h3 class="text-2xl font-bold font-heading text-gray-800 mb-2" data-i18n="form-title">Richiedi Info o Prenota una Visita</h3>
+                    <p class="text-xs text-gray-600 mb-6" data-i18n="form-sub">Compila il modulo per essere ricontattato dalla coordinatrice di Filosofia.</p>
+
+                    <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="form-name">Nome Genitore *</label>
+                            <input type="text" required placeholder="Mario Rossi" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-white">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="form-phone">Telefono *</label>
+                                <input type="tel" required placeholder="340 0000000" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="form-email">Email *</label>
+                                <input type="email" required placeholder="mario@email.it" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-white">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="form-child-age">Sezione del Bambino/a</label>
+                            <select class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-white">
+                                <option>Sezione Piccoli (3 anni)</option>
+                                <option>Sezione Medi (4 anni)</option>
+                                <option>Sezione Grandi / Remigini (5-6 anni)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 uppercase mb-1" data-i18n="form-msg">Messaggio o Note (es. Celiachia/Allergie)</label>
+                            <textarea rows="3" placeholder="Vorrei informazioni sulla mensa gluten-free..." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-teal-500 focus:outline-none text-sm bg-white"></textarea>
+                        </div>
+
+                        <div class="flex items-center space-x-2">
+                            <input type="checkbox" id="privacy" required class="rounded text-teal-600 focus:ring-teal-500">
+                            <label for="privacy" class="text-xs text-gray-500" data-i18n="form-privacy">Accetto la gestione dei dati personali secondo la normativa privacy.</label>
+                        </div>
+
+                        <button type="submit" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold py-3.5 rounded-xl shadow-md transition-all text-sm uppercase tracking-wider" data-i18n="form-submit">
+                            Invia Richiesta
+                        </button>
+                    </form>
+
+                    <div id="form-success" class="hidden mt-4 p-4 bg-teal-100 border border-teal-300 text-teal-800 rounded-xl text-xs text-center font-bold">
+                        <i data-lucide="check-circle" class="w-5 h-5 mx-auto mb-1 text-teal-600"></i>
+                        <span data-i18n="form-success-text">Richiesta inviata con successo! Ti contatteremo entro 24 ore.</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-400 to-amber-400 flex items-center justify-center">
+                            <i data-lucide="sparkles" class="w-6 h-6 text-gray-900"></i>
+                        </div>
+                        <span class="text-xl font-bold font-heading">Filosofia</span>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed" data-i18n="footer-desc">
+                        Scuola dell'Infanzia Privata Bilingue (3–6 anni) a Palo del Colle. Educazione sensoriale senza schermi per una crescita sana e felice.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold font-heading text-sm text-amber-300 uppercase mb-3">Sezioni</h4>
+                    <ul class="space-y-2 text-xs text-gray-300">
+                        <li><a href="#filosofia" class="hover:text-teal-400">La Nostra Filosofia</a></li>
+                        <li><a href="#bilinguismo" class="hover:text-teal-400">Bilinguismo (IT/EN/ES)</a></li>
+                        <li><a href="#menu" class="hover:text-teal-400">Mensa Celiaci e Intolleranze</a></li>
+                        <li><a href="#stagioni" class="hover:text-teal-400">Attività nelle 4 Stagioni</a></li>
+                        <li><a href="#iscrizioni" class="hover:text-teal-400">Iscrizioni Online</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold font-heading text-sm text-amber-300 uppercase mb-3">Lingue Studiate</h4>
+                    <ul class="space-y-2 text-xs text-gray-300">
+                        <li>🇮🇹 Italiano</li>
+                        <li>🇬🇧 English Immersion</li>
+                        <li>🇪🇸 Español Temprano</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold font-heading text-sm text-amber-300 uppercase mb-3">Seguici</h4>
+                    <div class="flex space-x-3">
+                        <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-gray-800 hover:bg-teal-600 flex items-center justify-center transition-colors">
+                            <i data-lucide="facebook" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-gray-800 hover:bg-rose-500 flex items-center justify-center transition-colors">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-6 text-center text-xs text-gray-500">
+                <p>&copy; 2026 Scuola dell'Infanzia Bilingue Filosofia - Palo del Colle (BA). Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL FOR SAMPLE PHOTO UPLOAD -->
+    <div id="upload-modal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl relative">
+            <button onclick="closeUploadModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            
+            <h3 class="text-xl font-bold font-heading text-gray-800 mb-2">Carica una Foto Demo</h3>
+            <p class="text-xs text-gray-500 mb-4">Simula il caricamento di un'immagine nello spazio riservato del tuo bambino.</p>
+
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Titolo Foto</label>
+                    <input type="text" id="custom-photo-title" placeholder="Es. Primo giorno nell'orto" class="w-full px-3 py-2 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-teal-500">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Categoria</label>
+                    <select id="custom-photo-cat" class="w-full px-3 py-2 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-teal-500">
+                        <option value="attivita">Outdoor</option>
+                        <option value="laboratori">Laboratorio</option>
+                        <option value="lingue">Bilingue</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 uppercase mb-1">URL Immagine</label>
+                    <input type="text" id="custom-photo-url" placeholder="Incolla URL o lascia vuoto per default" class="w-full px-3 py-2 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-teal-500">
+                </div>
+
+                <button onclick="addCustomPhoto()" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 rounded-xl shadow text-sm">
+                    Aggiungi alla Galleria
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="fixed inset-0 bg-black/85 backdrop-blur-md z-50 hidden flex flex-col items-center justify-center p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white bg-white/20 p-2 rounded-full hover:bg-white/40 transition-all">
+            <i data-lucide="x" class="w-7 h-7"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="Fullscreen photo" class="max-h-[80vh] max-w-[90vw] rounded-2xl shadow-2xl object-contain">
+        <h4 id="lightbox-caption" class="text-white font-heading font-bold text-lg mt-4 text-center"></h4>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        lucide.createIcons();
+
+        // Weekly Menu Data
+        const menuData = {
+            lunedi: {
+                day: "Pranzo del Lunedì",
+                primo: "Risottino biologico alle zucchine e caciotta dolce locale",
+                secondo: "Polpettine al vapore con carote baby al forno e olio EVO di Palo",
+                frutta: "Mela biologica a spicchi",
+                merenda: "Yogurt biologico con banana schiacciata e biscotto di farro"
+            },
+            martedi: {
+                day: "Pranzo del Martedì",
+                primo: "Pasta corta biologica al pomodorino fresco e basilico dell'orto",
+                secondo: "Filetto di merluzzo al vapore con purè di patate biologiche",
+                frutta: "Banana bio di stagione",
+                merenda: "Spremuta d'arancia fresca con fetta di pane casereccio all'olio"
+            },
+            mercoledi: {
+                day: "Pranzo del Mercoledì",
+                primo: "Vellutata di zucca bio con crostini integrali gluten-free",
+                secondo: "Bocconcini di tacchino biologico al vapore con piselli fini",
+                frutta: "Pera di stagione",
+                merenda: "Frullato di frutta fresca e plumcake fatto in casa"
+            },
+            giovedi: {
+                day: "Pranzo del Giovedì",
+                primo: "Gnocchetti di patate freschi con crema di ricotta di murgia",
+                secondo: "Uovo biologico strapazzato soft con finocchi al vapore",
+                frutta: "Spicchi di arancia dolce",
+                merenda: "Pane di Altamura bio con mela cotta"
+            },
+            venerdi: {
+                day: "Pranzo del Venerdì",
+                primo: "Zuppetta delicata di lenticchie rosse e farro",
+                secondo: "Bastoncini di pesce bio al forno con zucchine alla giuliana",
+                frutta: "Macedonia di frutta fresca al naturale",
+                merenda: "Yogurt con miele biologico e cereali croccanti"
+            }
+        };
+
+        function showMenuDay(dayKey) {
+            const data = menuData[dayKey];
+            if (!data) return;
+
+            document.getElementById('menu-day-name').innerText = data.day;
+            document.getElementById('menu-primo').innerText = data.primo;
+            document.getElementById('menu-secondo').innerText = data.secondo;
+            document.getElementById('menu-frutta').innerText = data.frutta;
+            document.getElementById('menu-merenda').innerText = data.merenda;
+
+            ['lunedi', 'martedi', 'mercoledi', 'giovedi', 'venerdi'].forEach(d => {
+                const btn = document.getElementById(`tab-${d}`);
+                if (d === dayKey) {
+                    btn.className = "menu-tab-btn active bg-teal-600 text-white px-5 py-2.5 rounded-full text-xs font-bold shadow transition-all";
+                } else {
+                    btn.className = "menu-tab-btn bg-white hover:bg-amber-100 text-gray-700 px-5 py-2.5 rounded-full text-xs font-bold transition-all";
+                }
+            });
+        }
+
+        function downloadMenuPDF() {
+            const feedback = document.getElementById('pdf-feedback');
+            feedback.classList.remove('hidden');
+            setTimeout(() => {
+                feedback.classList.add('hidden');
+            }, 4000);
+        }
+
+        // Parent PIN Verification
+        function verifyParentPin() {
+            const pinInput = document.getElementById('parent-pin-input').value.trim();
+            const container = document.getElementById('parent-login-container');
+            const errorMsg = document.getElementById('pin-error-msg');
+            
+            if (pinInput === "1234") {
+                errorMsg.classList.add('hidden');
+                container.innerHTML = `
+                    <div class="bg-amber-400 text-gray-900 px-4 py-2 rounded-xl text-xs font-bold flex items-center space-x-2">
+                        <i data-lucide="check-circle" class="w-4 h-4 text-teal-900"></i>
+                        <span>Area Riservata Sbloccata!</span>
+                    </div>
+                `;
+                lucide.createIcons();
+
+                const grid = document.getElementById('gallery-grid');
+                const privateCard = document.createElement('div');
+                privateCard.className = `gal-item attivita bg-teal-50 border-2 border-teal-300 rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-all group cursor-pointer`;
+                privateCard.onclick = function() {
+                    openLightbox('https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1200&q=80', 'Area Privata: Attività di Oggi');
+                };
+
+                privateCard.innerHTML = `
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=600&q=80" alt="Foto Riservata" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 bg-teal-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase">Esclusivo Genitori</span>
+                        <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                            <i data-lucide="maximize-2" class="w-8 h-8"></i>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="font-bold font-heading text-teal-900 text-base">Album di Tuo Figlio</h4>
+                        <p class="text-xs text-teal-700 mt-1">Caricato oggi dalle maestre della scuola Filosofia.</p>
+                    </div>
+                `;
+                grid.prepend(privateCard);
+                lucide.createIcons();
+            } else {
+                errorMsg.classList.remove('hidden');
+            }
+        }
+
+        // Lightbox Functions
+        function openLightbox(imgSrc, caption) {
+            document.getElementById('lightbox-img').src = imgSrc;
+            document.getElementById('lightbox-caption').innerText = caption;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        // Translations Object
+        const i18n = {
+            it: {
+                "nav-philosophy": "Filosofia",
+                "nav-bilingual": "Bilinguismo",
+                "nav-team": "Maestre",
+                "nav-menu": "Mensa & Celiachia",
+                "nav-pricing": "Rette & INPS",
+                "nav-schedule": "Giornata Tipo",
+                "nav-seasons": "Stagioni",
+                "nav-photos": "Area Foto",
+                "nav-contact": "Contatti",
+                "nav-cta": "Iscrizioni 2026/27",
+                "hero-title-1": "Scuola dell'Infanzia Bilingue",
+                "hero-subtitle": "Benvenuti a <strong>Filosofia</strong>, la scuola dell'infanzia privata a Palo del Colle dove la crescita dei bambini avviene in un ambiente <strong>No-Screen (senza schermi)</strong>, stimolante, sensoriale e naturalmente multilingue in <strong>Italiano, Inglese e Spagnolo</strong>.",
+                "hero-btn-primary": "Iscrizioni Online",
+                "hero-btn-secondary": "La Nostra Filosofia",
+                "badge-screenfree": "Senza Schermi",
+                "badge-languages": "IT • EN • ES",
+                "badge-celiac": "Mensa Gluten-Free",
+                "policy-tag": "La Filosofia Educativa",
+                "policy-title": "Scuola dell'Infanzia \"Filosofia\": Scelta Screen-Free",
+                "policy-p1": "Presso la scuola dell'infanzia <strong>Filosofia</strong> a Palo del Colle, la nostra priorità pedagogica è garantire una crescita sana al riparo da iper-stimolazioni digitali. Crediamo fermamente nel valore del contatto con i materiali reali, della natura e della relazione interpersonale.",
+                "policy-box-title": "Uso Eccezionale degli Schermi",
+                "policy-box-desc": "I dispositivi digitali NON fanno parte della routine quotidiana. In casi del tutto eccezionali o durante eventi speciali festivi, proponiamo la visione guidata di cortometraggi d'autore o film d'animazione educativi esclusivamente in lingua originale (Inglese o Spagnolo) per favorire la comprensione uditiva.",
+                "sec-lang-tag": "Apprendimento Naturale",
+                "sec-lang-title": "Apprendimento Trilingue: IT, EN & ES",
+                "sec-lang-desc": "Alla scuola dell'infanzia <strong>Filosofia</strong> l'acquisizione delle lingue avviene spontaneamente durante il gioco, i canti e le routine di ogni giorno con maestre esperte e madrelingua.",
+                "team-tag": "Educatrici di Filosofia",
+                "team-title": "Le Nostre Maestre Madrelingua",
+                "team-desc": "Un team qualificato ed empatico che accompagna ogni bambino nel rispetto dei suoi tempi emotivi e di apprendimento.",
+                "menu-tag": "Cucina Interna Biologica",
+                "menu-title": "Alimentazione Sana & Menù Celiaci",
+                "menu-desc": "La mensa interna di <strong>Filosofia</strong> prepara pasti freschi biologici a filiera corta a Palo del Colle con massima attenzione per allergie e intolleranze.",
+                "celiac-badge": "100% Sicuro & Certificato",
+                "celiac-title": "Menù Dedicato per Celiaci e Intolleranze Alimentari",
+                "celiac-desc": "La scuola dispone di una cucina attrezzata con area separata esente da contaminazioni incrociate. Serviamo menù personalizzati per celiachia (Gluten-Free), intolleranza al lattosio, allergie alle uova e diete etiche, approvati da nutrizionista pediatrico.",
+                "celiac-btn": "Richiedi Menù Personalizzato",
+                "pricing-tag": "Rette Trasparenti",
+                "pricing-title": "Rette Mensili & Bonus INPS",
+                "pricing-desc": "La scuola <strong>Filosofia</strong> offre tariffe chiare e trasparenti. Tutte le fatture rilasciate sono idonee per ottenere il <strong>Bonus INPS</strong>.",
+                "sched-tag": "Programma Educativo",
+                "sched-main-title": "La Giornata Tipo a \"Filosofia\"",
+                "sched-sub": "Una routine rassicurante pensata per lo sviluppo sensoriale e relazionale in 3 lingue.",
+                "season-tag": "Progetti Annuali",
+                "season-title": "Le Attività nelle 4 Stagioni",
+                "season-desc": "Il nostro programma segue i ritmi della natura. Ogni stagione offre ai bambini nuove scoperte sensoriali e laboratori tematici bilingue.",
+                "season-aut-t": "Autunno",
+                "season-aut-1": "Vendemmia didattica e pigiatura",
+                "season-aut-2": "Raccolta delle olive in giardino",
+                "season-aut-3": "Laboratori creativi sui colori caldi",
+                "season-win-t": "Inverno",
+                "season-win-1": "Canti di Natale trilingue",
+                "season-win-2": "Letture animate al coperto",
+                "season-win-3": "Carnevale delle culture nel mondo",
+                "season-spr-t": "Primavera",
+                "season-spr-1": "Semina nell'orto botanico",
+                "season-spr-2": "Caccia alle uova (Easter Hunt)",
+                "season-spr-3": "Laboratori su fiori e insetti",
+                "season-sum-t": "Estate",
+                "season-sum-1": "Giochi d'acqua all'aperto",
+                "season-sum-2": "Summer camp linguistico",
+                "season-sum-3": "Cerimonia dei diplomi per i grandi",
+                "gal-tag": "Spazio Riservato",
+                "gal-title": "Galleria Foto Bambini",
+                "gal-desc": "I genitori iscritti a Filosofia possono accedere alla Galleria Riservata protetta da PIN per seguire i momenti più belli della giornata.",
+                "nav-enroll": "Iscrizioni",
+                "enr-tag": "Anno Scolastico 2026/2027",
+                "enr-title": "Iscrizioni Online Scuola dell'Infanzia",
+                "enr-sub": "Compila il modulo di pre-iscrizione per bambini dai 3 ai 6 anni. La segreteria ti contatterà per confermare il posto e organizzare un colloquio.",
+                "enr-sec-child": "1. Dati del Bambino/a",
+                "enr-lbl-cname": "Nome e Cognome *",
+                "enr-lbl-age": "Fascia d'Età *",
+                "opt-age-sel": "Seleziona l'età",
+                "opt-age-3": "Sezione Piccoli (3 anni)",
+                "opt-age-4": "Sezione Medi (4 anni)",
+                "opt-age-5": "Sezione Grandi (5-6 anni)",
+                "enr-sec-plan": "2. Piano Orario & Mensa",
+                "enr-lbl-plan": "Fascia Oraria *",
+                "opt-plan-1": "Tempo Parziale (07:30 - 13:30)",
+                "opt-plan-2": "Tempo Pieno (07:30 - 16:30)",
+                "opt-plan-3": "Tempo Prolungato (07:30 - 18:00)",
+                "enr-lbl-diet": "Esigenze Mensa *",
+                "opt-diet-1": "Menù Standard",
+                "opt-diet-2": "Menù Celiaci (Gluten-Free)",
+                "opt-diet-3": "Menù Intolleranze/Allergie",
+                "enr-sec-parent": "3. Dati Genitore",
+                "enr-lbl-pname": "Nome Genitore *",
+                "enr-lbl-phone": "Telefono *",
+                "enr-submit": "Invia Richiesta di Pre-Iscrizione",
+                "enr-success-t": "Pre-Iscrizione Inviata con Successo!",
+                "enr-success-d": "La tua richiesta è stata registrata. Riceverai a breve un'email o una chiamata dalla nostra segreteria per fissare il colloquio conoscitivo. Grazie!",
+                "enr-success-btn": "Invia un'altra iscrizione"
+            },
+            en: {
+                "nav-philosophy": "Philosophy",
+                "nav-bilingual": "Bilingualism",
+                "nav-team": "Teachers",
+                "nav-menu": "Canteen & Celiac",
+                "nav-pricing": "Rates & INPS",
+                "nav-schedule": "Daily Routine",
+                "nav-seasons": "Seasons",
+                "nav-photos": "Photo Area",
+                "nav-contact": "Contact",
+                "nav-cta": "Admissions 2026/27",
+                "hero-title-1": "Bilingual Kindergarten",
+                "hero-subtitle": "Welcome to <strong>Filosofia</strong>, the private kindergarten in Palo del Colle where children grow in a <strong>Screen-Free</strong>, sensory, and naturally multilingual environment in <strong>Italian, English, and Spanish</strong>.",
+                "hero-btn-primary": "Online Enrollment",
+                "hero-btn-secondary": "Our Philosophy",
+                "badge-screenfree": "Screen-Free",
+                "badge-languages": "IT • EN • ES",
+                "badge-celiac": "Gluten-Free Canteen",
+                "policy-tag": "Educational Philosophy",
+                "policy-title": "\"Filosofia\" Kindergarten: Screen-Free Policy",
+                "policy-p1": "At Filosofia kindergarten in Palo del Colle, our pedagogical priority is healthy growth away from passive screens, encouraging sensory contact, nature exploration, and direct relationships.",
+                "policy-box-title": "Exceptional Screen Usage Only",
+                "policy-box-desc": "Screens are NOT part of daily activities. Only on rare special occasions do we show educational animated films strictly in original languages (English/Spanish).",
+                "sec-lang-tag": "Natural Learning",
+                "sec-lang-title": "Trilingual Immersion: IT, EN & ES",
+                "sec-lang-desc": "At Filosofia kindergarten, language acquisition occurs naturally through play, music, and daily routines with native educators.",
+                "team-tag": "Filosofia Educators",
+                "team-title": "Our Native Teachers",
+                "team-desc": "A qualified and empathetic team supporting each child's unique emotional and learning pace.",
+                "menu-tag": "Organic In-House Kitchen",
+                "menu-title": "Healthy Nutrition & Celiac Menus",
+                "menu-desc": "Filosofia's internal kitchen prepares fresh organic meals with dedicated gluten-free and allergy-safe options.",
+                "celiac-badge": "100% Safe & Certified",
+                "celiac-title": "Dedicated Menu for Celiacs & Intolerances",
+                "celiac-desc": "Equipped with a separate preparation area free of cross-contamination for 100% safe gluten-free and allergy-friendly meals.",
+                "celiac-btn": "Request Custom Menu",
+                "pricing-tag": "Transparent Tuition",
+                "pricing-title": "Monthly Rates & INPS Bonus",
+                "pricing-desc": "Filosofia provides clear tuition fees. All invoices are eligible for the INPS Bonus refund.",
+                "sched-tag": "Educational Plan",
+                "sched-main-title": "Daily Routine at \"Filosofia\"",
+                "sched-sub": "A reassuring routine crafted for emotional and sensory development across 3 languages.",
+                "season-tag": "Annual Projects",
+                "season-title": "Activities Across 4 Seasons",
+                "season-desc": "Our program follows the rhythms of nature. Each season offers children new sensory discoveries and bilingual thematic workshops.",
+                "season-aut-t": "Autumn",
+                "season-aut-1": "Educational grape harvest & stomping",
+                "season-aut-2": "Olive picking in the garden",
+                "season-aut-3": "Creative warm-colors workshops",
+                "season-win-t": "Winter",
+                "season-win-1": "Trilingual Christmas carols",
+                "season-win-2": "Cozy indoor storytelling",
+                "season-win-3": "Carnival of world cultures",
+                "season-spr-t": "Spring",
+                "season-spr-1": "Sowing in the botanical garden",
+                "season-spr-2": "Easter Egg Hunt",
+                "season-spr-3": "Flowers & insects workshops",
+                "season-sum-t": "Summer",
+                "season-sum-1": "Outdoor water play",
+                "season-sum-2": "Linguistic summer camp",
+                "season-sum-3": "Graduation ceremony for seniors",
+                "gal-tag": "Private Space",
+                "gal-title": "Children's Photo Gallery",
+                "gal-desc": "Enrolled parents at Filosofia can access the PIN-protected gallery to view daily photos.",
+                "nav-enroll": "Enrollment",
+                "enr-tag": "School Year 2026/2027",
+                "enr-title": "Kindergarten Online Enrollment",
+                "enr-sub": "Complete the pre-enrollment form for children aged 3 to 6. Our office will contact you to confirm the spot and arrange an interview.",
+                "enr-sec-child": "1. Child's Details",
+                "enr-lbl-cname": "Full Name *",
+                "enr-lbl-age": "Age Group *",
+                "opt-age-sel": "Select age",
+                "opt-age-3": "Little Learners (3 years)",
+                "opt-age-4": "Middle Explorers (4 years)",
+                "opt-age-5": "Seniors (5-6 years)",
+                "enr-sec-plan": "2. Schedule & Meals",
+                "enr-lbl-plan": "Time Slot *",
+                "opt-plan-1": "Part-Time (07:30 - 13:30)",
+                "opt-plan-2": "Full-Time (07:30 - 16:30)",
+                "opt-plan-3": "Extended (07:30 - 18:00)",
+                "enr-lbl-diet": "Dietary Needs *",
+                "opt-diet-1": "Standard Menu",
+                "opt-diet-2": "Celiac Menu (Gluten-Free)",
+                "opt-diet-3": "Allergy/Intolerance Menu",
+                "enr-sec-parent": "3. Parent's Details",
+                "enr-lbl-pname": "Parent's Name *",
+                "enr-lbl-phone": "Phone Number *",
+                "enr-submit": "Submit Pre-Enrollment Request",
+                "enr-success-t": "Pre-Enrollment Successfully Submitted!",
+                "enr-success-d": "Your request has been recorded. You will soon receive an email or call from our office to schedule the introductory meeting. Thank you!",
+                "enr-success-btn": "Submit another enrollment"
+            },
+            es: {
+                "nav-philosophy": "Filosofía",
+                "nav-bilingual": "Bilingüismo",
+                "nav-team": "Educadoras",
+                "nav-menu": "Comedor y Celíacos",
+                "nav-pricing": "Cuotas e INPS",
+                "nav-schedule": "Jornada Tipo",
+                "nav-seasons": "Estaciones",
+                "nav-photos": "Zona Fotos",
+                "nav-contact": "Contacto",
+                "nav-cta": "Matrículas 2026/27",
+                "hero-title-1": "Escuela Infantil Bilingüe",
+                "hero-subtitle": "Bienvenidos a <strong>Filosofia</strong>, la escuela privada en Palo del Colle donde los niños crecen en un entorno <strong>Sin Pantallas</strong>, sensorial y multilingüe en <strong>Italiano, Inglés y Español</strong>.",
+                "hero-btn-primary": "Inscripción Online",
+                "hero-btn-secondary": "Nuestra Filosofía",
+                "badge-screenfree": "Sin Pantallas",
+                "badge-languages": "IT • EN • ES",
+                "badge-celiac": "Comedor Sin Gluten",
+                "policy-tag": "Filosofía Educativa",
+                "policy-title": "Escuela \"Filosofia\": Elección Sin Pantallas",
+                "policy-p1": "En la escuela infantil Filosofia en Palo del Colle priorizamos la exploración sensorial y el contacto humano directo libre de pantallas digitales pasivas.",
+                "policy-box-title": "Uso Excepcional de Pantallas",
+                "policy-box-desc": "Las pantallas NO forman parte del día a día. Solo en ocasiones especiales se proyectan cortometrajes educativos exclusivamente en idioma original (Inglés/Español).",
+                "sec-lang-tag": "Aprendizaje Natural",
+                "sec-lang-title": "Inmersión Trilingüe: IT, EN y ES",
+                "sec-lang-desc": "En Filosofia el aprendizaje lingüístico surge de forma natural mediante canciones, historias y actividades diarias con docentes nativas.",
+                "team-tag": "Equipo Educativo",
+                "team-title": "Nuestras Educadoras Nativas",
+                "team-desc": "Un equipo empático y especializado para acompañar el ritmo individual de cada niño.",
+                "menu-tag": "Cocina Propia Ecológica",
+                "menu-title": "Nutrición Sana y Menú Celíacos",
+                "menu-desc": "Cocinamos alimentos ecológicos frescos con menú certificado sin gluten y libre de alérgenos.",
+                "celiac-badge": "100% Seguro y Certificado",
+                "celiac-title": "Menú Específico para Celíacos e Intolerancias",
+                "celiac-desc": "Zona de preparación independiente sin contaminación cruzada para garantizar seguridad absoluta.",
+                "celiac-btn": "Solicitar Menú Personalizado",
+                "pricing-tag": "Cuotas Transparentes",
+                "pricing-title": "Tarifas y Ayuda Bonus INPS",
+                "pricing-desc": "La escuela Filosofia ofrece tarifas claras aptas para el reembolso del Bonus INPS.",
+                "sched-tag": "Programa Educativo",
+                "sched-main-title": "La Jornada Tipo en \"Filosofia\"",
+                "sched-sub": "Ritmos tranquilos para el desarrollo emocional y lingüístico en 3 idiomas.",
+                "season-tag": "Proyectos Anuales",
+                "season-title": "Actividades en las 4 Estaciones",
+                "season-desc": "Nuestro programa sigue los ritmos de la naturaleza. Cada estación ofrece nuevos descubrimientos sensoriales y talleres temáticos bilingües.",
+                "season-aut-t": "Otoño",
+                "season-aut-1": "Vendimia didáctica y pisado",
+                "season-aut-2": "Recogida de aceitunas en el jardín",
+                "season-aut-3": "Talleres creativos de colores cálidos",
+                "season-win-t": "Invierno",
+                "season-win-1": "Villancicos trilingües",
+                "season-win-2": "Lecturas animadas a cubierto",
+                "season-win-3": "Carnaval de culturas del mundo",
+                "season-spr-t": "Primavera",
+                "season-spr-1": "Siembra en el huerto botánico",
+                "season-spr-2": "Búsqueda de huevos (Easter Hunt)",
+                "season-spr-3": "Talleres de flores e insectos",
+                "season-sum-t": "Verano",
+                "season-sum-1": "Juegos de agua al aire libre",
+                "season-sum-2": "Campamento de verano lingüístico",
+                "season-sum-3": "Ceremonia de graduación (mayores)",
+                "gal-tag": "Espacio Privado",
+                "gal-title": "Galería de Fotos Privada",
+                "gal-desc": "Las familias de Filosofia pueden entrar con su PIN privado para ver las fotos del día.",
+                "nav-enroll": "Matrículas",
+                "enr-tag": "Curso 2026/2027",
+                "enr-title": "Matrícula Online Escuela Infantil",
+                "enr-sub": "Rellena el formulario de preinscripción para niños de 3 a 6 años. Secretaría te contactará para confirmar la plaza y organizar una entrevista.",
+                "enr-sec-child": "1. Datos del Niño/a",
+                "enr-lbl-cname": "Nombre y Apellidos *",
+                "enr-lbl-age": "Grupo de Edad *",
+                "opt-age-sel": "Selecciona la edad",
+                "opt-age-3": "Clase Pequeños (3 años)",
+                "opt-age-4": "Clase Medianos (4 años)",
+                "opt-age-5": "Clase Mayores (5-6 años)",
+                "enr-sec-plan": "2. Horario y Comedor",
+                "enr-lbl-plan": "Franja Horaria *",
+                "opt-plan-1": "Tiempo Parcial (07:30 - 13:30)",
+                "opt-plan-2": "Tiempo Completo (07:30 - 16:30)",
+                "opt-plan-3": "Horario Ampliado (07:30 - 18:00)",
+                "enr-lbl-diet": "Necesidades Comedor *",
+                "opt-diet-1": "Menú Estándar",
+                "opt-diet-2": "Menú Celíacos (Sin Gluten)",
+                "opt-diet-3": "Menú Intolerancias/Alergias",
+                "enr-sec-parent": "3. Datos del Padre/Madre",
+                "enr-lbl-pname": "Nombre del Padre/Madre *",
+                "enr-lbl-phone": "Teléfono *",
+                "enr-submit": "Enviar Solicitud de Preinscripción",
+                "enr-success-t": "¡Preinscripción Enviada con Éxito!",
+                "enr-success-d": "Tu solicitud ha sido registrada. Recibirás pronto un email o llamada de nuestra secretaría para concertar la entrevista. ¡Gracias!",
+                "enr-success-btn": "Enviar otra inscripción"
+            }
+        };
+
+        function setLanguage(lang) {
+            ['it', 'en', 'es'].forEach(l => {
+                const btn = document.getElementById(`lang-${l}`);
+                if (l === lang) {
+                    btn.className = "px-3 py-1.5 rounded-full bg-white text-teal-800 shadow-sm font-bold transition-all";
+                } else {
+                    btn.className = "px-3 py-1.5 rounded-full text-gray-500 hover:text-gray-800 transition-all font-medium";
+                }
+            });
+
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (i18n[lang] && i18n[lang][key]) {
+                    el.innerHTML = i18n[lang][key];
+                }
+            });
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        document.getElementById('mobile-menu-btn').addEventListener('click', toggleMobileMenu);
+
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gal-item');
+            const btns = document.querySelectorAll('.gal-btn');
+
+            btns.forEach(btn => {
+                if (btn.getAttribute('data-filter') === category) {
+                    btn.className = "gal-btn active bg-teal-600 text-white px-4 py-2 rounded-full text-xs font-semibold shadow-sm transition-all";
+                } else {
+                    btn.className = "gal-btn bg-gray-100 hover:bg-teal-100 text-gray-700 px-4 py-2 rounded-full text-xs font-semibold transition-all";
+                }
+            });
+
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            document.getElementById('form-success').classList.remove('hidden');
+            document.getElementById('contact-form').reset();
+            setTimeout(() => {
+                document.getElementById('form-success').classList.add('hidden');
+            }, 6000);
+        }
+
+        function handleEnrollmentSubmit(e) {
+            e.preventDefault();
+            document.getElementById('enrollment-form').classList.add('hidden');
+            document.getElementById('enrollment-success').classList.remove('hidden');
+        }
+
+        function resetEnrollment() {
+            document.getElementById('enrollment-form').reset();
+            document.getElementById('enrollment-form').classList.remove('hidden');
+            document.getElementById('enrollment-success').classList.add('hidden');
+        }
+
+        function openUploadModal() {
+            document.getElementById('upload-modal').classList.remove('hidden');
+        }
+
+        function closeUploadModal() {
+            document.getElementById('upload-modal').classList.add('hidden');
+        }
+
+        function addCustomPhoto() {
+            const title = document.getElementById('custom-photo-title').value || "Momento a Filosofia";
+            const category = document.getElementById('custom-photo-cat').value;
+            let url = document.getElementById('custom-photo-url').value;
+
+            if (!url) {
+                url = "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=600&q=80";
+            }
+
+            const grid = document.getElementById('gallery-grid');
+            const newCard = document.createElement('div');
+            newCard.className = `gal-item ${category} bg-white border border-gray-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all group cursor-pointer`;
+            newCard.onclick = function() { openLightbox(url, title); };
+
+            let badgeText = category === 'attivita' ? 'Outdoor' : (category === 'laboratori' ? 'Laboratorio' : 'Bilingue');
+
+            newCard.innerHTML = `
+                <div class="relative overflow-hidden h-56">
+                    <img src="${url}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/D8F3DC/059669?text=Nuova+Foto'">
+                    <span class="absolute top-3 left-3 bg-teal-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase">${badgeText}</span>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                        <i data-lucide="maximize-2" class="w-8 h-8"></i>
+                    </div>
+                </div>
+                <div class="p-5">
+                    <h4 class="font-bold font-heading text-gray-800 text-base">${title}</h4>
+                    <p class="text-xs text-gray-500 mt-1">Nuovo momento condiviso dalle maestre.</p>
+                </div>
+            `;
+
+            grid.prepend(newCard);
+            closeUploadModal();
+            lucide.createIcons();
+
+            document.getElementById('custom-photo-title').value = '';
+            document.getElementById('custom-photo-url').value = '';
+        }
+    </script>
+</body>
+</html>
